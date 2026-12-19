@@ -1,0 +1,12 @@
+Python 3.12.9
+> python verify_cycle_local_only.py
+17 exact mixtures; local lower and coupling upper agree (5/4 to 1)
+> python verify_cycle_max_gap_ratio.py
+144 supported words and 11-word primal: 11/9 > 6/5 [1, 1, 0, 1] [0, 1, 0, 0]
+> python verify_cycle_zero_offset_phase.py
+190 phase checks; simultaneous-positive exact witness passed
+> python verify_slots.py
+1296 1272 24
+> python verify.py
+1296 1272 24
+five exact irredundancy witnesses passed
